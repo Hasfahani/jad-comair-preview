@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://jadcomair.com/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/" />
+</url>
+<url>
+<loc>https://jadcomair.com/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/about" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/biographie" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/about" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/biographie</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/about" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/biographie" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/about" />
+</url>
+<url>
+<loc>https://jadcomair.com/press</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/press" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/presse" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/press" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/presse</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/press" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/presse" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/press" />
+</url>
+<url>
+<loc>https://jadcomair.com/media</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/media" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/medias" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/media" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/medias</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/media" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/medias" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/media" />
+</url>
+<url>
+<loc>https://jadcomair.com/books</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/books" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/livre" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/books" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/livre</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/books" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/livre" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/books" />
+</url>
+<url>
+<loc>https://jadcomair.com/foundation</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/foundation" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/fondation" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/foundation" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/fondation</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/foundation" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/fondation" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/foundation" />
+</url>
+<url>
+<loc>https://jadcomair.com/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/contact" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/contact" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/contact" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/contact" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/contact" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/contact" />
+</url>
+</urlset>

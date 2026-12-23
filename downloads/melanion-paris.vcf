@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Melanion Capital;;;;
+FN:Melanion Capital – Paris
+ORG:Melanion Capital
+EMAIL;TYPE=WORK,INTERNET:contact@melanion.com
+ADR;TYPE=WORK:;;17 Avenue George V;Paris;;75008;France
+URL:https://melanion.com/about/
+END:VCARD
