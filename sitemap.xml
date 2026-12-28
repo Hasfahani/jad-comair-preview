@@ -126,4 +126,16 @@
 <image:loc>https://jadcomair.com/images/jad-comair-panel-discussion.webp</image:loc>
 </image:image>
 </url>
+<url>
+<loc>https://jadcomair.com/legal</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/legal" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/mentions-legales" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/legal" />
+</url>
+<url>
+<loc>https://jadcomair.com/fr/mentions-legales</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://jadcomair.com/legal" />
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://jadcomair.com/fr/mentions-legales" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://jadcomair.com/legal" />
+</url>
 </urlset>
